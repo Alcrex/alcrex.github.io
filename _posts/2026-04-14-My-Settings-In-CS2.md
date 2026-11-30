@@ -24,39 +24,39 @@ Here are my settings for my laptop configuration in Counter-Strike 2.
 # Crosshair
 ## Alcrex
 ```
-CSGO-XhhT2-Upnts-tnkWt-RQBok-Mv5qB
+CSRMerNeTMZF5hywZTkCKokOMmqfy3ypUnwn2CPNnnuX2c
 ```
 ```
-CSGO-STH4e-Bibpx-GfrGH-OE2BX-wHH8D
+CSy7QLk3Jrajz9otsX2R9NjhsL9RnXdY7orAKSHXQuUArC
 ```
 ```
-CSGO-r32fm-dM73Y-aNRqn-mwHbk-VjmwG
+CSPuEq96XjLbhBbVkTRUuZ2By95vobcDmYSKiRXZDyRmTW
 ```
 ```
-CSGO-5vfT5-PDALp-rjQsJ-vyDwd-C2zkG
+CSE52kAbS9xq8oJqatpyPcbeKrLVsOd7H3E4Cjzz3JMiyE
 ```
 ## Nikola “NiKo” Kovač
 ```
-CSGO-oZXFi-DY8H6-Yeyxp-HmQTa-f2XDJ
+CSRNbxLcjDwwOWEvioNpKiQFwCSSCHbhFfJe7CDy48pwSZ
 ```
 ```
-CSGO-zZ2qS-NFXv7-nUbyE-LTXaj-6dMwF
+CSfnzruBQMVpHUhiiWYCZ3btrj9Qq3SnPYh9SFJZEqonpH
 ```
 ## Ilya “m0NESY” Osipov
 ```
-CSGO-H3Qks-UMQUi-YcphO-7Zh8P-AzZkF
+CS8AZ4jWo8JPKd9CX9hct457hUYkanWoFRX7SbppzddwYC
 ```
 ## Robin “ropz” Kool
 ```
-CSGO-Yyrjv-BnAsU-L3hrr-SfmLf-6G3tJ
+CShftoQqKfZNnCRuT3O4kcYKmNBTcBcr37bEVihEejMmWL
 ```
 ## Russel “Twistzz” Van Dulken
 ```
-CSGO-zWRiZ-W5HP2-N4e2z-AVQTL-kj74E
+CSJX7rjzzf8Htr2umvu8YHwOaAhyRvLaDSVHJBvrw7QeOL
 ```
 ## 叁胖OVO
 ```
-CSGO-fFm9z-2QJUC-ikiwa-qGJBx-OESZQ
+CS6ZPudua2963TK8ZuHzNMupRkeiuDEP9En5RpAEq8SZGn
 ```
 
 # Viewmodel
